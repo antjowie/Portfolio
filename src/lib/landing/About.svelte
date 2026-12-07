@@ -5,28 +5,24 @@
 <div id="about" class="p-4 py-8">
     <h2 class="text-light-a0 py-4 font-heading text-5xl font-bold">About me</h2>
     <p class="py-2">
-        I'm a game programmer specializing in gameplay, engine and deep technical work across Unreal
-        Engine 1 to 5. I've worked on multiple shipped titles, led teams during release, built tools
-        that accelerated development, collaborated on content and ported legacy codebases to modern
-        platforms. I'm experienced in all cycles of development, from assesments to going gold. I
-        enjoy working where systems, content and tooling intersect.
+        I'm a game programmer working across Unreal Engine 1 through 5, from gameplay and engine to
+        tools, build pipelines and platform support. I've shipped multiple titles, led a team
+        through release, and worked every phase of production.
     </p>
     <p class="py-2">
-        I quickly understand unfamiliar or deprecated systems and take ownership of complex problems
-        with confidence. From console optimization optimizing and platform SDK integration to
-        building CI/CD pipelines and untangling 20 year old code with no documentation. I bring
-        clarity and reliability to ambigious technical spaces. I strive to be a person a team can
-        rely on when something difficult needs to be understood and solved.
+        I go where the project needs me most, which makes me a generalist by choice. But I'm not
+        afraid to go deep when it counts, like untangling 20-year-old code with no documentation.
     </p>
     <p class="py-2">
-        I care deeply about collaboration. To make the most efficient decisions a team needs to be
-        aligned on a vision. I work closely with designers, artists and engineers to understand
-        their needs, reduce friction and accelerate development. I enjoy helping teams unblock
-        themselves, improve workflows and deliver features that genuinely move the project forward.
+        Making games is a creative effort, and it works best when every discipline is aligned. On
+        one project, I saw how much rode on animation and how little time there was, so I proposed
+        regular reviews with the art team to focus our effort where it counted. Those reviews led to
+        a Maya/Unreal retiming tool that we presented to the main development team, who welcomed it
+        as an improved workflow.
     </p>
     <p class="py-2">
-        If you need someone who can jump into any codebase, solve hard problems, bring clarity to
-        any request and help your team ship a better game, let's talk.
+        If you need someone who can focus on what matters most and help your team ship a better
+        game, let's talk.
     </p>
     <div class="py-8 text-primary-a50">
         <p class="flex justify-center py-2 font-heading text-4xl font-extrabold">Reach me on</p>
