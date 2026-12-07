@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Icon from "$lib/Icon.svelte";
+    import Icon from "#lib/Icon.svelte";
 </script>
 
 <div id="about" class="p-4 py-8">

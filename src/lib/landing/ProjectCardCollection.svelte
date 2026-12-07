@@ -1,6 +1,6 @@
 <script lang="ts">
-    import ProjectCard from "$lib/landing/ProjectCard.svelte";
-    import Button from "$lib/Button.svelte";
+    import ProjectCard from "#lib/landing/ProjectCard.svelte";
+    import Button from "#lib/Button.svelte";
 
     let { title = "Title", projects = [{}] } = $props();
 

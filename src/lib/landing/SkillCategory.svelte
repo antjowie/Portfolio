@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Icon from "$lib/Icon.svelte";
+    import Icon from "#lib/Icon.svelte";
 
     let { category, icons } = $props();
 </script>

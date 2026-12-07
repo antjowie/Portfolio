@@ -16,5 +16,7 @@
         ? 'bg-primary-a0 text-dark-a0 hover:bg-primary-a10'
         : 'text-light-a110 bg-surface-a10 font-semibold hover:bg-surface-a30 hover:text-light-a0'}
         hover:scale-110 active:scale-90"
-    {target}>{text}</a
+    {target}
 >
+    {text}
+</a>

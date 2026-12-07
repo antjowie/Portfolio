@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Icon from "$lib/Icon.svelte";
+    import Icon from "#lib/Icon.svelte";
     import { createTimeline, stagger, eases } from "animejs";
     import { onMount } from "svelte";
 

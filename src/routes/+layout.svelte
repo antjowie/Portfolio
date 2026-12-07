@@ -1,6 +1,6 @@
 <script lang="ts">
     import "./layout.css";
-    import favicon from "$lib/assets/favicon.svg";
+    import favicon from "#lib/assets/favicon.svg";
     import { onMount } from "svelte";
     import AOS from "aos";
     import "aos/dist/aos.css";

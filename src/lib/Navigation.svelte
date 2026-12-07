@@ -88,8 +88,10 @@
             class="hover-line {currentElem === 'work'
                 ? 'text-light-a0'
                 : 'text-light-a10'} hover:text-primary-a50 transition"
-            href="#work">Work</a
+            href="#work"
         >
+            Work
+        </a>
     </li>
     <li>
         <a
@@ -97,8 +99,10 @@
             class="hover-line {currentElem === 'experiences'
                 ? 'text-light-a0'
                 : 'text-light-a10'} hover:text-primary-a50 transition"
-            href="#experiences">Experiences</a
+            href="#experiences"
         >
+            Experiences
+        </a>
     </li>
     <li>
         <a
@@ -106,8 +110,10 @@
             class="hover-line {currentElem === 'about'
                 ? 'text-light-a0'
                 : 'text-light-a10'} hover:text-primary-a50 transition"
-            href="#about">About me</a
+            href="#about"
         >
+            About me
+        </a>
     </li>
 {/snippet}
 
@@ -135,7 +141,7 @@
         </ul>
     </nav>
 {:else if desktopView}
-    <div class="fixed right-16 bottom-8 z-50" transition:fade>
+    <div class="fixed right-16 bottom-8 z-50 pointer-events-none" transition:fade>
         <Icon class="animate-bounce text-4xl opacity-75" icon="ic:outline-mouse" />
     </div>
 {/if}

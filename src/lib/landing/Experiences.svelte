@@ -73,9 +73,9 @@
                 out:fly={{ x: 40 * (toRight ? -1 : 1), duration: 250 }}
             >
                 <h2 class="text-2xl font-bold">{current.title}</h2>
-                <a class="hover-line" href={current.href} target="_blank" rel="noreferrer"
-                    ><h2 class="text-highlight inline text-2xl font-bold">#{current.company}</h2></a
-                >
+                <a class="hover-line" href={current.href} target="_blank" rel="noreferrer">
+                    <h2 class="text-highlight inline text-2xl font-bold">#{current.company}</h2>
+                </a>
                 <h3 class="mb-4">{current.duration}</h3>
                 <ul class="">
                     {#each current.text as entry (entry)}

@@ -1,10 +1,10 @@
 <script lang="ts">
-    import Navigation from "$lib/Navigation.svelte";
-    import Hero from "$lib/landing/Hero.svelte";
-    import Intro from "$lib/landing/Intro.svelte";
-    import ProjectCardCollection from "$lib/landing/ProjectCardCollection.svelte";
-    import Experiences from "$lib/landing/Experiences.svelte";
-    import About from "$lib/landing/About.svelte";
+    import Navigation from "#lib/Navigation.svelte";
+    import Hero from "#lib/landing/Hero.svelte";
+    import Intro from "#lib/landing/Intro.svelte";
+    import ProjectCardCollection from "#lib/landing/ProjectCardCollection.svelte";
+    import Experiences from "#lib/landing/Experiences.svelte";
+    import About from "#lib/landing/About.svelte";
 
     const workData = {
         title: "Projects I've worked on",
@@ -18,7 +18,7 @@
                 text: "A medieval, dark fantasy, souls-like action-RPG",
                 tasks: [
                     "Drive and own technical implementation on enemy and boss features",
-                    "Assess and improve cross discpline workflows by custom tooling",
+                    "Assess and improve cross discipline workflows by custom tooling",
                     "Optimize to remain within performance and networking targets",
                     "Heavy focus on animation, ai and custom tooling"
                 ]
@@ -41,7 +41,7 @@
                 src: "projects/shoot/title.jpg",
                 title: "Last Resort",
                 summary: "UE4 - Network Developer - 32 weeks",
-                text: "A 4 player co-op first person shooter. Hunt down hordes of aliens on the first extrarerrestrial resort",
+                text: "A 4 player co-op first person shooter. Hunt down hordes of aliens on the first extraterrestrial resort",
                 tasks: [
                     "Profiling and optimizing network quality",
                     "Integrating netcode with Steam",
@@ -148,7 +148,7 @@
         <Intro asSidebar={true} />
     </div>
 
-    <div class="col-span-3 col-start-2">
+    <div class="col-start-2 col-span-3">
         <Hero />
         <div class="block relative max-w-screen-2xl p-4 sm:p-8 xl:px-16 xl:pr-80">
             <div class="xl:hidden"><Intro /></div>
@@ -156,13 +156,14 @@
             <div data-aos="fade-up"><Experiences /></div>
             <!-- <div data-aos="fade-up"><ProjectCardCollection data={blogData}/></div> -->
             <div data-aos="fade-up"><About /></div>
-            <div
-                class="absolute right-0 left-0 h-12 px-6 flex justify-end items-center bg-surface-a10/50"
-            >
-                <a href="https://github.com/antjowie/Portfolio" target="_blank" class="hover-line"
-                    >site</a
-                >
-            </div>
         </div>
+    </div>
+
+    <div
+        class="z-50 col-start-1 col-span-full h-12 px-6 flex justify-end items-center bg-surface-a10/50"
+    >
+        <a href="https://github.com/antjowie/Portfolio" target="_blank" class="hover-line">
+            site
+        </a>
     </div>
 </div>
